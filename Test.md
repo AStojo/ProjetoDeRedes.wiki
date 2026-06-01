@@ -5,8 +5,6 @@ _____________________________________________________
 CLASSES DO PROJETO
 _____________________________________________________
 
-Ficheiro | Descrição
-
 Servidor.java | Arranca o servidor TCP e UDP
 
 Atendente.java | Trata cada cliente ligado
