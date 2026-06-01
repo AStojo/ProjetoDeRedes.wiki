@@ -1,7 +1,9 @@
 Projeto Sockets - Grupo 2
 Redes de Computadores 2025/2026
+_____________________________________________________
 
-Ficheiros do projeto
+CLASSES DO PROJETO
+_____________________________________________________
 
 Ficheiro | Descrição
 
