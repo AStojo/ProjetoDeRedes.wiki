@@ -17,10 +17,11 @@ Cliente.java | Aplicação do cliente
 
 ThreadRecetora.java | Recebe mensagens do servidor em paralelo
 
-UdpServidorDescoberta.java| Responde a pedidos UDP\n
+UdpServidorDescoberta.java| Responde a pedidos UDP
+
 UdpClienteDescoberta.java | Descobre o servidor na rede via UDP
 
-
+______________________________________________________
 Como testar a funcionalidade UDP
 
 Iniciar o servidor normalmente
